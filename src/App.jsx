@@ -36,8 +36,8 @@ function App() {
 
         <div className="hero-right">
           <img
-            src="https://images.unsplash.com/photo-1494790108377-be9c29b29330"
-            alt="profile"
+            src="/ProfilePicture.jpeg"
+            alt="Profile Picture"
           />
         </div>
       </section>
@@ -47,7 +47,7 @@ function App() {
 
         <div className="card">
           <p>
-            Saat ini bekerja sebagai Customer Service dan memiliki pengalaman
+            Saat ini bekerja sebagai Customer Service di Bank Central Asia (BCA) dan memiliki pengalaman
             dalam pengelolaan keuangan proyek, audit vendor, pengawasan
             operasional, serta koordinasi tim lintas divisi.
           </p>
@@ -195,7 +195,7 @@ function App() {
           <div className="interest">
             ⭐
             <h3>Favorite Actor</h3>
-            <p>Charlie Cox.</p>
+            <p>Charlie Cox</p>
           </div>
 
         </div>
@@ -210,7 +210,7 @@ function App() {
         <h2>Contact</h2>
 
         <div className="contact-card">
-          <p>📧 nfadhillah234@gmail.com</p>
+          <p>📧 nfadhillah526@gmail.com</p>
           <p>📱 +6289660843389</p>
           <p>💼 Nurul Fadhillah</p>
           <p>📍 Indonesia</p>
